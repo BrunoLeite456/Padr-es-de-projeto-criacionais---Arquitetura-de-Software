@@ -1,0 +1,20 @@
+{
+  "name": "padr-es-de-projeto-criacionais---arquitetura-de-software",
+  "version": "1.0.0",
+  "description": "Padrões de projeto criacionais - Arquitetura de Software",
+  "homepage": "https://github.com/BrunoLeite456/Padr-es-de-projeto-criacionais---Arquitetura-de-Software#readme",
+  "bugs": {
+    "url": "https://github.com/BrunoLeite456/Padr-es-de-projeto-criacionais---Arquitetura-de-Software/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrunoLeite456/Padr-es-de-projeto-criacionais---Arquitetura-de-Software.git"
+  },
+  "license": "ISC",
+  "author": "Bruno",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
